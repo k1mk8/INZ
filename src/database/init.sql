@@ -28,36 +28,64 @@ VALUES ('administrator', 'admin@example.com', '013c6889f799cd986a735118e1888727d
 INSERT INTO news (title, content, author_id, is_published, published_at)
 VALUES 
 (
-  'Planowany nabór wniosków w ramach działania 2.3 Cyfrowe Lubelskie w ochronie zdrowia programu Fundusze Europejskie dla Lubelskiego',
-  '<p>
-      Zapraszamy instytucje ochrony zdrowia do współpracy w zakresie opracowania dokumentacji aplikacyjnej dla projektów ubiegających się o dofinansowanie w ramach działania 2.3 Cyfrowe Lubelskie w ochronie zdrowia programu Fundusze Europejskie dla Lubelskiego.
-    </p>
-
-    <p>Nabór wniosków planowany jest od <strong>20.10 do 20.11.2025 roku</strong>.</p>
-
-    <p>O dofinansowanie mogą ubiegać się projekty:</p>
-
-    <ul>
-      <li>
-        z zakresu usług e-zdrowia oraz informatyzacji jednostek w sektorze ochrony zdrowia mające na celu zapewnienie interoperacyjności i integrację systemów informatycznych świadczeniodawców z centralną architekturą informatyczną e-zdrowia, w tym: wsparcie rozwoju elektronicznej dokumentacji medycznej, rozwiązań z zakresu telemedycyny, sztucznej inteligencji oraz cyfryzacji procesów back-office i rozwoju infrastruktury informatycznej służącej poprawie dojrzałości cyfrowej placówek medycznych;
-      </li>
-      <li>
-        z zakresu rozwoju cyberbezpieczeństwa, tj. wzmacniające bezpieczeństwo świadczenia e-usług lub systemów informatycznych poprzez budowę lub modernizację istniejących systemów, o zasięgu regionalnym i lokalnym.
-      </li>
-    </ul>
+    'Działanie 3.4 Zrównoważona gospodarka wodno-ściekowa',
+    '
+    <h2><strong>Działanie 3.4 Zrównoważona gospodarka wodno-ściekowa</strong></h2>
 
     <p>
-      Łączna pula środków przeznaczonych dla działania: <strong>35 713 635,92 zł</strong>.
+        Nabór umożliwia współfinansowanie projektów w zakresie wspierania dostępu do wody
+        oraz zrównoważonej gospodarki wodnej.
     </p>
 
-    <p>Zapraszamy do kontaktu i zapoznania się ze szczegółową ofertą.</p>',
-  1, TRUE, NOW()
+    <p><strong>Typy projektu:</strong></p>
+
+    <ol>
+        <li>
+            Projekty z zakresu gospodarki ściekowej w aglomeracjach od co najmniej 2 tys.
+            do poniżej 15 tys. RLM ujętych w KPOŚK, które nie spełniają wymogów Dyrektywy
+            Rady z dnia 21 maja 1991 r. dotyczącej oczyszczania ścieków komunalnych.
+        </li>
+
+        <li>
+            Projekty z zakresu budowy infrastruktury do ujmowania, uzdatniania i dystrybucji
+            wody, realizowane w ograniczonym zakresie jako element kompleksowych projektów
+            regulujących gospodarkę ściekową (w ramach KPOŚK) lub jako samodzielne projekty
+            na obszarach, dla których zapewniony jest odpowiedni sposób zagospodarowania
+            ścieków zgodny z Dyrektywą Rady z dnia 21 maja 1991 r., dotyczącą oczyszczania
+            ścieków komunalnych.
+        </li>
+
+        <li>
+            Projekty z zakresu modernizacji, naprawy infrastruktury do ujmowania,
+            uzdatniania i dystrybucji wody, ograniczające straty w dostawach wody do
+            spożycia, zmniejszające ryzyko wystąpienia awarii oraz zwiększające efektywność
+            wykorzystania wody w gminach o liczbie ludności nie większej niż 15 tys.
+            mieszkańców.
+        </li>
+    </ol>
+
+    <p>
+        <strong>Data ogłoszenia naboru:</strong> 22.10.2026 r.
+    </p>
+
+    <p>
+        <strong>Maksymalna wartość dofinansowania:</strong> 85%
+    </p>
+
+    <p>
+        <strong>Data zakończenia naboru:</strong> 03.12.2026 r.
+    </p>
+
+    <p>Zapraszamy do współpracy.</p>
+    ',
+    1,
+    TRUE,
+    NOW()
 ),
 (
   'Weryfikacji infrastruktury pod względem wpływu na klimat w latach 2021–2027',
-  '<p>
+  '
       Zapraszamy Wnioskodawców / Beneficjentów funduszy europejskich do współpracy w zakresie opracowania analizy odporności infrastruktury na zmiany klimatu.
-    </p>
 
     <p>
       Projekty infrastrukturalne w perspektywie 2021–2027 podlegają obowiązkowi weryfikacji pod względem wpływu na klimat zgodnie z metodologią wynikającą z Zawiadomienia Komisji Europejskiej z 16.09.2021 r. pn. „Wytyczne techniczne dotyczące weryfikacji infrastruktury pod względem wpływu na klimat w latach 2021–2027 (2021/C 373/01)”.
